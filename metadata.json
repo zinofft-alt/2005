@@ -1,0 +1,6 @@
+{
+  "name": "مراقبة جودة البروفيلات",
+  "description": "تطبيق ويب متكامل لمراقبة جودة بروفيلات الألمنيوم في المصنع مع ميزة حفظ المراجع الهندسية والتخزين المحلي الآمن.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
